@@ -58,8 +58,6 @@ Markdown
 
 ![Horizon](https://github.com/hsa1970/hello-world/blob/master/sysadmin_now.png)
 
-https://github.com/hsa1970/hello-world/blob/master/sysadmin_now.png
-
 Two spaces at the end of a line leave a asasas askjaskjas askasaksj asaskjahs kasjkash asasaskjh asasaskjh asasasas khakjshas asasaskjh asasas line break.
 
 
