@@ -15,6 +15,11 @@ Some text with a reference-2  [^2]
 
 Some text with hidden reference-3 [3]
 
+```plantuml
+Bob -> Alice : hello
+Alice -> Bob : Go Away
+```
+
 The following is `System.out.println("Java");`  Java code.
 
 **Below is code block with java syntax highlighting;**
