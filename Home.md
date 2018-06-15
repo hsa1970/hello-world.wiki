@@ -70,7 +70,7 @@ B-->|not ok|D(bu da boyle)
 
 **PLantUML**
 
-```puml
+```plantuml
 skinparam handwritten true
 start
 if (multiprocessor?) then (yes)
@@ -88,7 +88,7 @@ endif
 
 **PLantUML-2**
 
-```puml
+```plantuml
 skinparam handwritten true
 start
 
@@ -102,7 +102,7 @@ stop
 
 
 
-```puml
+```plantuml
 skinparam handwritten true
 Class Car {
   String brand;
