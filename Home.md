@@ -15,7 +15,7 @@ Some text with a reference-2  [^2]
 
 Some text with hidden reference-3 [3]
 
-```plantuml
+```uml
 Bob -> Alice : hello
 Alice -> Bob : Go Away
 ```
