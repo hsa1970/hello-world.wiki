@@ -15,10 +15,10 @@ Some text with a reference-2  [^2]
 
 Some text with hidden reference-3 [3]
 
-```uml
-Bob -> Alice : hello
-Alice -> Bob : Go Away
-```
+##Below is puml-1
+
+![alternative text](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/hsa1970/hello-world/master/hud.puml)
+
 
 The following is `System.out.println("Java");`  Java code.
 
