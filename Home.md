@@ -17,7 +17,7 @@ Some text with hidden reference-3 [3]
 
 ##Below is puml-1
 
-![alternative text](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/hsa1970/hello-world/master/hud.puml?ttl=2)
+![alternative text](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/hsa1970/hello-world/master/hud.puml?ttl=3)
 
 
 The following is `System.out.println("Java");`  Java code.
